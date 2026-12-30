@@ -1,0 +1,21 @@
+{
+  "Plugs": "المقابس",
+  "Title": "العنوان",
+  "Ask before switching": "السؤال قبل التبديل",
+  "Never switch from this card": "عدم التبديل أبدًا من هذه البطاقة",
+  "Standby below (watts)": "وضع الاستعداد تحت (واط)",
+  "Compact view": "عرض مضغوط",
+  "Advanced": "خيارات متقدمة",
+  "Power now": "القدرة الآن",
+  "{0} of {1} switched on": "{0} من {1} قيد التشغيل",
+  "standby": "استعداد",
+  "not available": "غير متاح",
+  "Really switch?": "هل تريد التبديل فعلًا؟",
+  "Switch": "تبديل",
+  "Switching is locked": "التبديل مقفل",
+  "Peak": "الذروة",
+  "Last 24 hours": "آخر 24 ساعة",
+  "Running": "يعمل",
+  "Update available": "تحديث متاح",
+  "Weak Wi-Fi": "Wi-Fi ضعيف"
+}

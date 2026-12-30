@@ -1,0 +1,21 @@
+{
+  "Plugs": "Vtičnice",
+  "Title": "Naslov",
+  "Ask before switching": "Vprašaj pred preklopom",
+  "Never switch from this card": "Nikoli ne preklapljaj s te kartice",
+  "Standby below (watts)": "Pripravljenost pod (vati)",
+  "Compact view": "Strnjen pogled",
+  "Advanced": "Napredno",
+  "Power now": "Moč zdaj",
+  "{0} of {1} switched on": "{0} od {1} vklopljenih",
+  "standby": "pripravljenost",
+  "not available": "ni na voljo",
+  "Really switch?": "Res preklopiti?",
+  "Switch": "Preklopi",
+  "Switching is locked": "Preklapljanje je zaklenjeno",
+  "Peak": "Vrh",
+  "Last 24 hours": "Zadnjih 24 ur",
+  "Running": "Deluje",
+  "Update available": "Na voljo je posodobitev",
+  "Weak Wi-Fi": "Šibek Wi-Fi"
+}

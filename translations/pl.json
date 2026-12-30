@@ -1,0 +1,21 @@
+{
+  "Plugs": "Gniazdka",
+  "Title": "Tytuł",
+  "Ask before switching": "Pytaj przed przełączeniem",
+  "Never switch from this card": "Nigdy nie przełączaj z tej karty",
+  "Standby below (watts)": "Czuwanie poniżej (waty)",
+  "Compact view": "Widok kompaktowy",
+  "Advanced": "Zaawansowane",
+  "Power now": "Moc teraz",
+  "{0} of {1} switched on": "{0} z {1} włączonych",
+  "standby": "czuwanie",
+  "not available": "niedostępny",
+  "Really switch?": "Na pewno przełączyć?",
+  "Switch": "Przełącz",
+  "Switching is locked": "Przełączanie jest zablokowane",
+  "Peak": "Szczyt",
+  "Last 24 hours": "Ostatnie 24 godziny",
+  "Running": "Działa",
+  "Update available": "Dostępna aktualizacja",
+  "Weak Wi-Fi": "Słabe Wi-Fi"
+}

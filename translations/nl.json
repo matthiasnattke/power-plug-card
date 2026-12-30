@@ -1,0 +1,21 @@
+{
+  "Plugs": "Stekkers",
+  "Title": "Titel",
+  "Ask before switching": "Vragen vóór het schakelen",
+  "Never switch from this card": "Nooit vanaf deze kaart schakelen",
+  "Standby below (watts)": "Stand-by onder (watt)",
+  "Compact view": "Compacte weergave",
+  "Advanced": "Geavanceerd",
+  "Power now": "Vermogen nu",
+  "{0} of {1} switched on": "{0} van {1} ingeschakeld",
+  "standby": "stand-by",
+  "not available": "niet beschikbaar",
+  "Really switch?": "Echt schakelen?",
+  "Switch": "Schakelen",
+  "Switching is locked": "Schakelen is vergrendeld",
+  "Peak": "Piek",
+  "Last 24 hours": "Afgelopen 24 uur",
+  "Running": "Actief",
+  "Update available": "Update beschikbaar",
+  "Weak Wi-Fi": "Zwakke wifi"
+}

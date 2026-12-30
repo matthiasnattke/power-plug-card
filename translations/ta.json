@@ -1,0 +1,21 @@
+{
+  "Plugs": "பிளக்குகள்",
+  "Title": "தலைப்பு",
+  "Ask before switching": "மாற்றும் முன் கேட்கவும்",
+  "Never switch from this card": "இந்த அட்டையிலிருந்து ஒருபோதும் மாற்ற வேண்டாம்",
+  "Standby below (watts)": "இதற்குக் கீழ் காத்திருப்பு (வாட்)",
+  "Compact view": "சுருக்கமான காட்சி",
+  "Advanced": "மேம்பட்டவை",
+  "Power now": "தற்போதைய மின்திறன்",
+  "{0} of {1} switched on": "{1}-இல் {0} இயக்கத்தில்",
+  "standby": "காத்திருப்பு",
+  "not available": "கிடைக்கவில்லை",
+  "Really switch?": "உண்மையில் மாற்றவா?",
+  "Switch": "மாற்று",
+  "Switching is locked": "மாற்றுதல் பூட்டப்பட்டுள்ளது",
+  "Peak": "உச்சம்",
+  "Last 24 hours": "கடந்த 24 மணி நேரம்",
+  "Running": "இயங்குகிறது",
+  "Update available": "புதுப்பிப்பு உள்ளது",
+  "Weak Wi-Fi": "பலவீனமான Wi-Fi"
+}

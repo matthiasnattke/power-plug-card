@@ -1,0 +1,21 @@
+{
+  "Plugs": "Վարդակներ",
+  "Title": "Վերնագիր",
+  "Ask before switching": "Հարցնել միացնելուց առաջ",
+  "Never switch from this card": "Երբեք չփոխել այս քարտից",
+  "Standby below (watts)": "Սպասման ռեժիմ՝ սրանից ցածր (վատտ)",
+  "Compact view": "Սեղմ տեսք",
+  "Advanced": "Լրացուցիչ",
+  "Power now": "Հզորությունն այժմ",
+  "{0} of {1} switched on": "{1}-ից {0}-ը միացված է",
+  "standby": "սպասման ռեժիմ",
+  "not available": "հասանելի չէ",
+  "Really switch?": "Իսկապե՞ս փոխել",
+  "Switch": "Փոխել",
+  "Switching is locked": "Փոխելն արգելափակված է",
+  "Peak": "Գագաթ",
+  "Last 24 hours": "Վերջին 24 ժամը",
+  "Running": "Աշխատում է",
+  "Update available": "Հասանելի է թարմացում",
+  "Weak Wi-Fi": "Թույլ Wi-Fi"
+}

@@ -1,0 +1,21 @@
+{
+  "Plugs": "Steker",
+  "Title": "Judul",
+  "Ask before switching": "Tanya sebelum mengalihkan",
+  "Never switch from this card": "Jangan pernah alihkan dari kartu ini",
+  "Standby below (watts)": "Siaga di bawah (watt)",
+  "Compact view": "Tampilan ringkas",
+  "Advanced": "Lanjutan",
+  "Power now": "Daya sekarang",
+  "{0} of {1} switched on": "{0} dari {1} menyala",
+  "standby": "siaga",
+  "not available": "tidak tersedia",
+  "Really switch?": "Yakin ingin mengalihkan?",
+  "Switch": "Alihkan",
+  "Switching is locked": "Pengalihan dikunci",
+  "Peak": "Puncak",
+  "Last 24 hours": "24 jam terakhir",
+  "Running": "Berjalan",
+  "Update available": "Pembaruan tersedia",
+  "Weak Wi-Fi": "Wi-Fi lemah"
+}

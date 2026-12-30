@@ -1,0 +1,21 @@
+{
+  "Plugs": "ప్లగ్‌లు",
+  "Title": "శీర్షిక",
+  "Ask before switching": "మార్చే ముందు అడగండి",
+  "Never switch from this card": "ఈ కార్డ్ నుండి ఎప్పుడూ మార్చవద్దు",
+  "Standby below (watts)": "దీనికంటే తక్కువైతే స్టాండ్‌బై (వాట్లు)",
+  "Compact view": "సంక్షిప్త వీక్షణ",
+  "Advanced": "అధునాతనం",
+  "Power now": "ప్రస్తుత విద్యుత్",
+  "{0} of {1} switched on": "{1}లో {0} ఆన్",
+  "standby": "స్టాండ్‌బై",
+  "not available": "అందుబాటులో లేదు",
+  "Really switch?": "నిజంగా మార్చాలా?",
+  "Switch": "మార్చు",
+  "Switching is locked": "మార్చడం లాక్ చేయబడింది",
+  "Peak": "గరిష్ఠం",
+  "Last 24 hours": "గత 24 గంటలు",
+  "Running": "నడుస్తోంది",
+  "Update available": "అప్‌డేట్ అందుబాటులో ఉంది",
+  "Weak Wi-Fi": "బలహీనమైన Wi-Fi"
+}

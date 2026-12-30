@@ -1,0 +1,21 @@
+{
+  "Plugs": "Plygiau",
+  "Title": "Teitl",
+  "Ask before switching": "Gofyn cyn newid",
+  "Never switch from this card": "Peidio byth â newid o’r cerdyn hwn",
+  "Standby below (watts)": "Wrth gefn o dan (watiau)",
+  "Compact view": "Golwg gryno",
+  "Advanced": "Uwch",
+  "Power now": "Pŵer nawr",
+  "{0} of {1} switched on": "{0} o {1} ymlaen",
+  "standby": "wrth gefn",
+  "not available": "ddim ar gael",
+  "Really switch?": "Newid go iawn?",
+  "Switch": "Newid",
+  "Switching is locked": "Mae newid wedi’i gloi",
+  "Peak": "Brig",
+  "Last 24 hours": "24 awr ddiwethaf",
+  "Running": "Yn rhedeg",
+  "Update available": "Diweddariad ar gael",
+  "Weak Wi-Fi": "Wi-Fi gwan"
+}

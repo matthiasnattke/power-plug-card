@@ -1,0 +1,21 @@
+{
+  "Plugs": "Prize",
+  "Title": "Titlu",
+  "Ask before switching": "Întreabă înainte de comutare",
+  "Never switch from this card": "Nu comuta niciodată de pe acest card",
+  "Standby below (watts)": "În așteptare sub (wați)",
+  "Compact view": "Vizualizare compactă",
+  "Advanced": "Avansat",
+  "Power now": "Putere acum",
+  "{0} of {1} switched on": "{0} din {1} pornite",
+  "standby": "în așteptare",
+  "not available": "indisponibil",
+  "Really switch?": "Sigur comutați?",
+  "Switch": "Comută",
+  "Switching is locked": "Comutarea este blocată",
+  "Peak": "Vârf",
+  "Last 24 hours": "Ultimele 24 de ore",
+  "Running": "Funcționează",
+  "Update available": "Actualizare disponibilă",
+  "Weak Wi-Fi": "Wi-Fi slab"
+}

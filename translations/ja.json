@@ -1,0 +1,21 @@
+{
+  "Plugs": "プラグ",
+  "Title": "タイトル",
+  "Ask before switching": "切り替え前に確認する",
+  "Never switch from this card": "このカードからは切り替えない",
+  "Standby below (watts)": "これ未満は待機(ワット)",
+  "Compact view": "コンパクト表示",
+  "Advanced": "詳細設定",
+  "Power now": "現在の電力",
+  "{0} of {1} switched on": "{1}個中{0}個がオン",
+  "standby": "待機",
+  "not available": "利用できません",
+  "Really switch?": "本当に切り替えますか?",
+  "Switch": "切り替え",
+  "Switching is locked": "切り替えはロックされています",
+  "Peak": "ピーク",
+  "Last 24 hours": "過去 24 時間",
+  "Running": "運転中",
+  "Update available": "更新があります",
+  "Weak Wi-Fi": "Wi-Fi が弱い"
+}

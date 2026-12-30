@@ -1,0 +1,21 @@
+{
+  "Plugs": "Pistikud",
+  "Title": "Pealkiri",
+  "Ask before switching": "Küsi enne lülitamist",
+  "Never switch from this card": "Ära lülita kunagi sellelt kaardilt",
+  "Standby below (watts)": "Ooterežiim alla (vatti)",
+  "Compact view": "Kompaktne vaade",
+  "Advanced": "Täpsemalt",
+  "Power now": "Võimsus praegu",
+  "{0} of {1} switched on": "{0} / {1} sisse lülitatud",
+  "standby": "ooterežiim",
+  "not available": "pole saadaval",
+  "Really switch?": "Kas tõesti lülitada?",
+  "Switch": "Lülita",
+  "Switching is locked": "Lülitamine on lukustatud",
+  "Peak": "Tipp",
+  "Last 24 hours": "Viimased 24 tundi",
+  "Running": "Töötab",
+  "Update available": "Uuendus saadaval",
+  "Weak Wi-Fi": "Nõrk Wi-Fi"
+}

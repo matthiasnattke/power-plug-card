@@ -1,0 +1,21 @@
+{
+  "Plugs": "Πρίζες",
+  "Title": "Τίτλος",
+  "Ask before switching": "Ερώτηση πριν από την εναλλαγή",
+  "Never switch from this card": "Ποτέ εναλλαγή από αυτήν την κάρτα",
+  "Standby below (watts)": "Αναμονή κάτω από (βατ)",
+  "Compact view": "Συμπαγής προβολή",
+  "Advanced": "Για προχωρημένους",
+  "Power now": "Ισχύς τώρα",
+  "{0} of {1} switched on": "{0} από {1} ενεργές",
+  "standby": "αναμονή",
+  "not available": "μη διαθέσιμο",
+  "Really switch?": "Σίγουρα εναλλαγή;",
+  "Switch": "Εναλλαγή",
+  "Switching is locked": "Η εναλλαγή είναι κλειδωμένη",
+  "Peak": "Αιχμή",
+  "Last 24 hours": "Τελευταίες 24 ώρες",
+  "Running": "Σε λειτουργία",
+  "Update available": "Διαθέσιμη ενημέρωση",
+  "Weak Wi-Fi": "Αδύναμο Wi-Fi"
+}

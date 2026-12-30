@@ -1,0 +1,21 @@
+{
+  "Plugs": "Uttag",
+  "Title": "Titel",
+  "Ask before switching": "Fråga före växling",
+  "Never switch from this card": "Växla aldrig från det här kortet",
+  "Standby below (watts)": "Standby under (watt)",
+  "Compact view": "Kompakt vy",
+  "Advanced": "Avancerat",
+  "Power now": "Effekt nu",
+  "{0} of {1} switched on": "{0} av {1} på",
+  "standby": "standby",
+  "not available": "inte tillgänglig",
+  "Really switch?": "Vill du verkligen växla?",
+  "Switch": "Växla",
+  "Switching is locked": "Växling är låst",
+  "Peak": "Topp",
+  "Last 24 hours": "Senaste 24 timmarna",
+  "Running": "Igång",
+  "Update available": "Uppdatering tillgänglig",
+  "Weak Wi-Fi": "Svagt Wi-Fi"
+}

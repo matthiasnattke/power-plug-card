@@ -1,0 +1,21 @@
+{
+  "Plugs": "Enchufes",
+  "Title": "Título",
+  "Ask before switching": "Preguntar antes de conmutar",
+  "Never switch from this card": "No conmutar nunca desde esta tarjeta",
+  "Standby below (watts)": "En espera por debajo de (vatios)",
+  "Compact view": "Vista compacta",
+  "Advanced": "Avanzado",
+  "Power now": "Potencia ahora",
+  "{0} of {1} switched on": "{0} de {1} encendidos",
+  "standby": "en espera",
+  "not available": "no disponible",
+  "Really switch?": "¿Conmutar de verdad?",
+  "Switch": "Conmutar",
+  "Switching is locked": "La conmutación está bloqueada",
+  "Peak": "Pico",
+  "Last 24 hours": "Últimas 24 horas",
+  "Running": "En marcha",
+  "Update available": "Actualización disponible",
+  "Weak Wi-Fi": "Wi-Fi débil"
+}

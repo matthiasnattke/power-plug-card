@@ -1,0 +1,21 @@
+{
+  "Plugs": "Pistorasiat",
+  "Title": "Otsikko",
+  "Ask before switching": "Kysy ennen kytkemistä",
+  "Never switch from this card": "Älä koskaan kytke tästä kortista",
+  "Standby below (watts)": "Valmiustila alle (wattia)",
+  "Compact view": "Tiivis näkymä",
+  "Advanced": "Lisäasetukset",
+  "Power now": "Teho nyt",
+  "{0} of {1} switched on": "{0}/{1} päällä",
+  "standby": "valmiustila",
+  "not available": "ei käytettävissä",
+  "Really switch?": "Kytketäänkö varmasti?",
+  "Switch": "Kytke",
+  "Switching is locked": "Kytkeminen on lukittu",
+  "Peak": "Huippu",
+  "Last 24 hours": "Viimeiset 24 tuntia",
+  "Running": "Käynnissä",
+  "Update available": "Päivitys saatavilla",
+  "Weak Wi-Fi": "Heikko Wi-Fi"
+}

@@ -1,0 +1,21 @@
+{
+  "Plugs": "Utičnice",
+  "Title": "Naslov",
+  "Ask before switching": "Pitaj pre prebacivanja",
+  "Never switch from this card": "Nikad ne prebacuj sa ove kartice",
+  "Standby below (watts)": "Pripravnost ispod (vati)",
+  "Compact view": "Sažet prikaz",
+  "Advanced": "Napredno",
+  "Power now": "Snaga sada",
+  "{0} of {1} switched on": "{0} od {1} uključeno",
+  "standby": "pripravnost",
+  "not available": "nije dostupno",
+  "Really switch?": "Zaista prebaciti?",
+  "Switch": "Prebaci",
+  "Switching is locked": "Prebacivanje je zaključano",
+  "Peak": "Vrhunac",
+  "Last 24 hours": "Poslednja 24 sata",
+  "Running": "Radi",
+  "Update available": "Dostupno ažuriranje",
+  "Weak Wi-Fi": "Slab Wi-Fi"
+}

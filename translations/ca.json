@@ -1,0 +1,21 @@
+{
+  "Plugs": "Endolls",
+  "Title": "Títol",
+  "Ask before switching": "Pregunta abans de commutar",
+  "Never switch from this card": "No commutis mai des d’aquesta targeta",
+  "Standby below (watts)": "En espera per sota de (watts)",
+  "Compact view": "Vista compacta",
+  "Advanced": "Avançat",
+  "Power now": "Potència ara",
+  "{0} of {1} switched on": "{0} de {1} encesos",
+  "standby": "en espera",
+  "not available": "no disponible",
+  "Really switch?": "Commutar de debò?",
+  "Switch": "Commuta",
+  "Switching is locked": "La commutació està bloquejada",
+  "Peak": "Pic",
+  "Last 24 hours": "Últimes 24 hores",
+  "Running": "En marxa",
+  "Update available": "Actualització disponible",
+  "Weak Wi-Fi": "Wi-Fi feble"
+}

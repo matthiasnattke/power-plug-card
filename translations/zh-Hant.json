@@ -1,0 +1,21 @@
+{
+  "Plugs": "插座",
+  "Title": "標題",
+  "Ask before switching": "切換前詢問",
+  "Never switch from this card": "不允許從此卡片切換",
+  "Standby below (watts)": "低於此值為待機(瓦)",
+  "Compact view": "精簡檢視",
+  "Advanced": "進階",
+  "Power now": "目前功率",
+  "{0} of {1} switched on": "{1} 個中有 {0} 個已開啟",
+  "standby": "待機",
+  "not available": "無法使用",
+  "Really switch?": "確定要切換嗎?",
+  "Switch": "切換",
+  "Switching is locked": "切換已鎖定",
+  "Peak": "峰值",
+  "Last 24 hours": "過去 24 小時",
+  "Running": "運轉中",
+  "Update available": "有可用更新",
+  "Weak Wi-Fi": "Wi-Fi 訊號弱"
+}

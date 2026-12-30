@@ -1,0 +1,21 @@
+{
+  "Plugs": "Innstungur",
+  "Title": "Titill",
+  "Ask before switching": "Spyrja áður en skipt er",
+  "Never switch from this card": "Aldrei skipta frá þessu spjaldi",
+  "Standby below (watts)": "Biðstaða undir (vött)",
+  "Compact view": "Þétt sýn",
+  "Advanced": "Ítarlegt",
+  "Power now": "Afl núna",
+  "{0} of {1} switched on": "Kveikt á {0} af {1}",
+  "standby": "biðstaða",
+  "not available": "ekki tiltækt",
+  "Really switch?": "Viltu örugglega skipta?",
+  "Switch": "Skipta",
+  "Switching is locked": "Skipting er læst",
+  "Peak": "Toppur",
+  "Last 24 hours": "Síðustu 24 klukkustundir",
+  "Running": "Í gangi",
+  "Update available": "Uppfærsla í boði",
+  "Weak Wi-Fi": "Veikt Wi-Fi"
+}

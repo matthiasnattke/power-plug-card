@@ -1,0 +1,6 @@
+{
+  "name": "Power Plug Card",
+  "filename": "power-plug-card.js",
+  "render_readme": true,
+  "homeassistant": "2025.1.0"
+}

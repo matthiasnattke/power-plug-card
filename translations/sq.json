@@ -1,0 +1,21 @@
+{
+  "Plugs": "Prizat",
+  "Title": "Titulli",
+  "Ask before switching": "Pyet para ndërrimit",
+  "Never switch from this card": "Mos ndërro kurrë nga kjo kartë",
+  "Standby below (watts)": "Në gatishmëri nën (vat)",
+  "Compact view": "Pamje kompakte",
+  "Advanced": "Të avancuara",
+  "Power now": "Fuqia tani",
+  "{0} of {1} switched on": "{0} nga {1} të ndezura",
+  "standby": "në gatishmëri",
+  "not available": "i padisponueshëm",
+  "Really switch?": "Ta ndërroj vërtet?",
+  "Switch": "Ndërro",
+  "Switching is locked": "Ndërrimi është i kyçur",
+  "Peak": "Kulmi",
+  "Last 24 hours": "24 orët e fundit",
+  "Running": "Në punë",
+  "Update available": "Përditësim i disponueshëm",
+  "Weak Wi-Fi": "Wi-Fi i dobët"
+}

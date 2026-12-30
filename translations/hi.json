@@ -1,0 +1,21 @@
+{
+  "Plugs": "प्लग",
+  "Title": "शीर्षक",
+  "Ask before switching": "बदलने से पहले पूछें",
+  "Never switch from this card": "इस कार्ड से कभी न बदलें",
+  "Standby below (watts)": "इससे नीचे स्टैंडबाय (वॉट)",
+  "Compact view": "संक्षिप्त दृश्य",
+  "Advanced": "उन्नत",
+  "Power now": "अभी की पावर",
+  "{0} of {1} switched on": "{1} में से {0} चालू",
+  "standby": "स्टैंडबाय",
+  "not available": "उपलब्ध नहीं",
+  "Really switch?": "सच में बदलें?",
+  "Switch": "बदलें",
+  "Switching is locked": "बदलना लॉक है",
+  "Peak": "अधिकतम",
+  "Last 24 hours": "पिछले 24 घंटे",
+  "Running": "चल रहा है",
+  "Update available": "अपडेट उपलब्ध",
+  "Weak Wi-Fi": "कमज़ोर Wi-Fi"
+}

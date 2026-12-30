@@ -1,0 +1,21 @@
+{
+  "Plugs": "플러그",
+  "Title": "제목",
+  "Ask before switching": "전환 전에 확인",
+  "Never switch from this card": "이 카드에서 전환하지 않음",
+  "Standby below (watts)": "이 값 미만은 대기(와트)",
+  "Compact view": "간단히 보기",
+  "Advanced": "고급",
+  "Power now": "현재 전력",
+  "{0} of {1} switched on": "{1}개 중 {0}개 켜짐",
+  "standby": "대기",
+  "not available": "사용할 수 없음",
+  "Really switch?": "정말 전환할까요?",
+  "Switch": "전환",
+  "Switching is locked": "전환이 잠겨 있음",
+  "Peak": "최대",
+  "Last 24 hours": "지난 24시간",
+  "Running": "작동 중",
+  "Update available": "업데이트 있음",
+  "Weak Wi-Fi": "Wi-Fi 신호 약함"
+}

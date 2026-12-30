@@ -1,0 +1,21 @@
+{
+  "Plugs": "প্লাগ",
+  "Title": "শিরোনাম",
+  "Ask before switching": "চালু/বন্ধের আগে জিজ্ঞাসা করুন",
+  "Never switch from this card": "এই কার্ড থেকে কখনো চালু/বন্ধ নয়",
+  "Standby below (watts)": "এর নিচে স্ট্যান্ডবাই (ওয়াট)",
+  "Compact view": "সংক্ষিপ্ত দৃশ্য",
+  "Advanced": "উন্নত",
+  "Power now": "এখন বিদ্যুৎ",
+  "{0} of {1} switched on": "{1}টির মধ্যে {0}টি চালু",
+  "standby": "স্ট্যান্ডবাই",
+  "not available": "পাওয়া যাচ্ছে না",
+  "Really switch?": "সত্যিই পরিবর্তন করবেন?",
+  "Switch": "চালু/বন্ধ",
+  "Switching is locked": "চালু/বন্ধ লক করা আছে",
+  "Peak": "সর্বোচ্চ",
+  "Last 24 hours": "গত 24 ঘণ্টা",
+  "Running": "চলছে",
+  "Update available": "আপডেট পাওয়া যাচ্ছে",
+  "Weak Wi-Fi": "দুর্বল Wi-Fi"
+}

@@ -1,0 +1,21 @@
+{
+  "Plugs": "ปลั๊ก",
+  "Title": "หัวเรื่อง",
+  "Ask before switching": "ถามก่อนสลับ",
+  "Never switch from this card": "ห้ามสลับจากการ์ดนี้",
+  "Standby below (watts)": "สแตนด์บายเมื่อต่ำกว่า (วัตต์)",
+  "Compact view": "มุมมองกะทัดรัด",
+  "Advanced": "ขั้นสูง",
+  "Power now": "กำลังไฟขณะนี้",
+  "{0} of {1} switched on": "เปิดอยู่ {0} จาก {1}",
+  "standby": "สแตนด์บาย",
+  "not available": "ใช้งานไม่ได้",
+  "Really switch?": "ต้องการสลับจริงหรือไม่",
+  "Switch": "สลับ",
+  "Switching is locked": "การสลับถูกล็อก",
+  "Peak": "สูงสุด",
+  "Last 24 hours": "24 ชั่วโมงล่าสุด",
+  "Running": "กำลังทำงาน",
+  "Update available": "มีอัปเดต",
+  "Weak Wi-Fi": "Wi-Fi อ่อน"
+}

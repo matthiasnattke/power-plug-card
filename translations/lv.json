@@ -1,0 +1,21 @@
+{
+  "Plugs": "Kontaktligzdas",
+  "Title": "Virsraksts",
+  "Ask before switching": "Jautāt pirms pārslēgšanas",
+  "Never switch from this card": "Nekad nepārslēgt no šīs kartītes",
+  "Standby below (watts)": "Gaidstāve zem (vati)",
+  "Compact view": "Kompakts skats",
+  "Advanced": "Papildu",
+  "Power now": "Jauda tagad",
+  "{0} of {1} switched on": "Ieslēgtas {0} no {1}",
+  "standby": "gaidstāve",
+  "not available": "nav pieejams",
+  "Really switch?": "Vai tiešām pārslēgt?",
+  "Switch": "Pārslēgt",
+  "Switching is locked": "Pārslēgšana ir bloķēta",
+  "Peak": "Maksimums",
+  "Last 24 hours": "Pēdējās 24 stundas",
+  "Running": "Darbojas",
+  "Update available": "Pieejams atjauninājums",
+  "Weak Wi-Fi": "Vājš Wi-Fi"
+}

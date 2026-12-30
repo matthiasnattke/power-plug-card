@@ -1,0 +1,21 @@
+{
+  "Plugs": "Entxufeak",
+  "Title": "Izenburua",
+  "Ask before switching": "Galdetu aldatu aurretik",
+  "Never switch from this card": "Inoiz ez aldatu txartel honetatik",
+  "Standby below (watts)": "Egonean honen azpitik (watt)",
+  "Compact view": "Ikuspegi trinkoa",
+  "Advanced": "Aurreratua",
+  "Power now": "Potentzia orain",
+  "{0} of {1} switched on": "{1}(e)tik {0} piztuta",
+  "standby": "egonean",
+  "not available": "ez dago erabilgarri",
+  "Really switch?": "Benetan aldatu?",
+  "Switch": "Aldatu",
+  "Switching is locked": "Aldaketa blokeatuta dago",
+  "Peak": "Gailurra",
+  "Last 24 hours": "Azken 24 orduak",
+  "Running": "Martxan",
+  "Update available": "Eguneraketa eskuragarri",
+  "Weak Wi-Fi": "Wi-Fi ahula"
+}

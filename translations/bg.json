@@ -1,0 +1,21 @@
+{
+  "Plugs": "Контакти",
+  "Title": "Заглавие",
+  "Ask before switching": "Питане преди превключване",
+  "Never switch from this card": "Никога да не се превключва от тази карта",
+  "Standby below (watts)": "В готовност под (вата)",
+  "Compact view": "Компактен изглед",
+  "Advanced": "Разширени",
+  "Power now": "Мощност сега",
+  "{0} of {1} switched on": "{0} от {1} включени",
+  "standby": "в готовност",
+  "not available": "недостъпно",
+  "Really switch?": "Наистина ли да се превключи?",
+  "Switch": "Превключване",
+  "Switching is locked": "Превключването е заключено",
+  "Peak": "Пик",
+  "Last 24 hours": "Последните 24 часа",
+  "Running": "Работи",
+  "Update available": "Налична актуализация",
+  "Weak Wi-Fi": "Слаб Wi-Fi"
+}

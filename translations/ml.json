@@ -1,0 +1,21 @@
+{
+  "Plugs": "പ്ലഗുകൾ",
+  "Title": "തലക്കെട്ട്",
+  "Ask before switching": "മാറ്റുന്നതിന് മുമ്പ് ചോദിക്കുക",
+  "Never switch from this card": "ഈ കാർഡിൽ നിന്ന് ഒരിക്കലും മാറ്റരുത്",
+  "Standby below (watts)": "ഇതിന് താഴെ സ്റ്റാൻഡ്‌ബൈ (വാട്ട്)",
+  "Compact view": "ചുരുക്കിയ കാഴ്ച",
+  "Advanced": "വിപുലമായവ",
+  "Power now": "ഇപ്പോഴത്തെ പവർ",
+  "{0} of {1} switched on": "{1}-ൽ {0} ഓൺ",
+  "standby": "സ്റ്റാൻഡ്‌ബൈ",
+  "not available": "ലഭ്യമല്ല",
+  "Really switch?": "ശരിക്കും മാറ്റണോ?",
+  "Switch": "മാറ്റുക",
+  "Switching is locked": "മാറ്റുന്നത് ലോക്ക് ചെയ്തിരിക്കുന്നു",
+  "Peak": "പരമാവധി",
+  "Last 24 hours": "കഴിഞ്ഞ 24 മണിക്കൂർ",
+  "Running": "പ്രവർത്തിക്കുന്നു",
+  "Update available": "അപ്‌ഡേറ്റ് ലഭ്യമാണ്",
+  "Weak Wi-Fi": "ദുർബലമായ Wi-Fi"
+}

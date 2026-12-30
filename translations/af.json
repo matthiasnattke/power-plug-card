@@ -1,0 +1,21 @@
+{
+  "Plugs": "Kragproppe",
+  "Title": "Titel",
+  "Ask before switching": "Vra voor skakeling",
+  "Never switch from this card": "Moet nooit van hierdie kaart af skakel nie",
+  "Standby below (watts)": "Bystand onder (watt)",
+  "Compact view": "Kompakte aansig",
+  "Advanced": "Gevorderd",
+  "Power now": "Krag nou",
+  "{0} of {1} switched on": "{0} van {1} aangeskakel",
+  "standby": "bystand",
+  "not available": "nie beskikbaar nie",
+  "Really switch?": "Regtig skakel?",
+  "Switch": "Skakel",
+  "Switching is locked": "Skakeling is gesluit",
+  "Peak": "Piek",
+  "Last 24 hours": "Laaste 24 uur",
+  "Running": "Loop",
+  "Update available": "Opdatering beskikbaar",
+  "Weak Wi-Fi": "Swak Wi-Fi"
+}

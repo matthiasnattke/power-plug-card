@@ -1,0 +1,21 @@
+{
+  "Plugs": "Prises",
+  "Title": "Titre",
+  "Ask before switching": "Demander avant de commuter",
+  "Never switch from this card": "Ne jamais commuter depuis cette carte",
+  "Standby below (watts)": "En veille en dessous de (watts)",
+  "Compact view": "Vue compacte",
+  "Advanced": "Avancé",
+  "Power now": "Puissance actuelle",
+  "{0} of {1} switched on": "{0} sur {1} allumées",
+  "standby": "en veille",
+  "not available": "indisponible",
+  "Really switch?": "Vraiment commuter ?",
+  "Switch": "Commuter",
+  "Switching is locked": "La commutation est verrouillée",
+  "Peak": "Pic",
+  "Last 24 hours": "Dernières 24 heures",
+  "Running": "En marche",
+  "Update available": "Mise à jour disponible",
+  "Weak Wi-Fi": "Wi-Fi faible"
+}

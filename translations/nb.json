@@ -1,0 +1,21 @@
+{
+  "Plugs": "Stikkontakter",
+  "Title": "Tittel",
+  "Ask before switching": "Spør før av/på",
+  "Never switch from this card": "Slå aldri av/på fra dette kortet",
+  "Standby below (watts)": "Hvilemodus under (watt)",
+  "Compact view": "Kompakt visning",
+  "Advanced": "Avansert",
+  "Power now": "Effekt nå",
+  "{0} of {1} switched on": "{0} av {1} på",
+  "standby": "hvilemodus",
+  "not available": "ikke tilgjengelig",
+  "Really switch?": "Vil du virkelig bytte?",
+  "Switch": "Slå av/på",
+  "Switching is locked": "Av/på er låst",
+  "Peak": "Topp",
+  "Last 24 hours": "Siste 24 timer",
+  "Running": "Går",
+  "Update available": "Oppdatering tilgjengelig",
+  "Weak Wi-Fi": "Svakt Wi-Fi"
+}

@@ -1,0 +1,21 @@
+{
+  "Plugs": "پریزها",
+  "Title": "عنوان",
+  "Ask before switching": "پرسش پیش از روشن/خاموش کردن",
+  "Never switch from this card": "هرگز از این کارت روشن/خاموش نشود",
+  "Standby below (watts)": "آماده‌به‌کار زیر (وات)",
+  "Compact view": "نمای فشرده",
+  "Advanced": "پیشرفته",
+  "Power now": "توان اکنون",
+  "{0} of {1} switched on": "{0} از {1} روشن",
+  "standby": "آماده‌به‌کار",
+  "not available": "در دسترس نیست",
+  "Really switch?": "واقعاً تغییر داده شود؟",
+  "Switch": "تغییر وضعیت",
+  "Switching is locked": "تغییر وضعیت قفل است",
+  "Peak": "اوج",
+  "Last 24 hours": "۲۴ ساعت گذشته",
+  "Running": "در حال کار",
+  "Update available": "به‌روزرسانی موجود است",
+  "Weak Wi-Fi": "Wi-Fi ضعیف"
+}

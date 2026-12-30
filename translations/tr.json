@@ -1,0 +1,21 @@
+{
+  "Plugs": "Prizler",
+  "Title": "Başlık",
+  "Ask before switching": "Değiştirmeden önce sor",
+  "Never switch from this card": "Bu karttan asla değiştirme",
+  "Standby below (watts)": "Bunun altında bekleme (watt)",
+  "Compact view": "Sıkışık görünüm",
+  "Advanced": "Gelişmiş",
+  "Power now": "Şu anki güç",
+  "{0} of {1} switched on": "{1} prizden {0} tanesi açık",
+  "standby": "bekleme",
+  "not available": "kullanılamıyor",
+  "Really switch?": "Gerçekten değiştirilsin mi?",
+  "Switch": "Değiştir",
+  "Switching is locked": "Değiştirme kilitli",
+  "Peak": "En yüksek",
+  "Last 24 hours": "Son 24 saat",
+  "Running": "Çalışıyor",
+  "Update available": "Güncelleme var",
+  "Weak Wi-Fi": "Zayıf Wi-Fi"
+}

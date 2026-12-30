@@ -1,0 +1,21 @@
+{
+  "Plugs": "שקעים",
+  "Title": "כותרת",
+  "Ask before switching": "לשאול לפני מיתוג",
+  "Never switch from this card": "לעולם לא למתג מכרטיס זה",
+  "Standby below (watts)": "המתנה מתחת ל־(ואט)",
+  "Compact view": "תצוגה קומפקטית",
+  "Advanced": "מתקדם",
+  "Power now": "הספק כעת",
+  "{0} of {1} switched on": "{0} מתוך {1} פועלים",
+  "standby": "המתנה",
+  "not available": "לא זמין",
+  "Really switch?": "למתג באמת?",
+  "Switch": "מיתוג",
+  "Switching is locked": "המיתוג נעול",
+  "Peak": "שיא",
+  "Last 24 hours": "24 השעות האחרונות",
+  "Running": "פועל",
+  "Update available": "עדכון זמין",
+  "Weak Wi-Fi": "Wi-Fi חלש"
+}

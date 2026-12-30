@@ -1,0 +1,21 @@
+{
+  "Plugs": "Plocóidí",
+  "Title": "Teideal",
+  "Ask before switching": "Fiafraigh roimh lascadh",
+  "Never switch from this card": "Ná lasc riamh ón gcárta seo",
+  "Standby below (watts)": "Ar fuireachas faoi bhun (vata)",
+  "Compact view": "Amharc dlúth",
+  "Advanced": "Casta",
+  "Power now": "Cumhacht anois",
+  "{0} of {1} switched on": "{0} as {1} ar siúl",
+  "standby": "ar fuireachas",
+  "not available": "níl ar fáil",
+  "Really switch?": "Lasc i ndáiríre?",
+  "Switch": "Lasc",
+  "Switching is locked": "Tá an lascadh faoi ghlas",
+  "Peak": "Buaic",
+  "Last 24 hours": "24 uair an chloig seo caite",
+  "Running": "Ag rith",
+  "Update available": "Nuashonrú ar fáil",
+  "Weak Wi-Fi": "Wi-Fi lag"
+}

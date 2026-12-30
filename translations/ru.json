@@ -1,0 +1,21 @@
+{
+  "Plugs": "Розетки",
+  "Title": "Заголовок",
+  "Ask before switching": "Спрашивать перед переключением",
+  "Never switch from this card": "Никогда не переключать из этой карточки",
+  "Standby below (watts)": "Ожидание ниже (Вт)",
+  "Compact view": "Компактный вид",
+  "Advanced": "Дополнительно",
+  "Power now": "Мощность сейчас",
+  "{0} of {1} switched on": "{0} из {1} включено",
+  "standby": "ожидание",
+  "not available": "недоступен",
+  "Really switch?": "Точно переключить?",
+  "Switch": "Переключить",
+  "Switching is locked": "Переключение заблокировано",
+  "Peak": "Пик",
+  "Last 24 hours": "Последние 24 часа",
+  "Running": "Работает",
+  "Update available": "Доступно обновление",
+  "Weak Wi-Fi": "Слабый Wi-Fi"
+}

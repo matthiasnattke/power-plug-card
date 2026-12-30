@@ -1,0 +1,21 @@
+{
+  "Plugs": "Zásuvky",
+  "Title": "Nadpis",
+  "Ask before switching": "Pred prepnutím sa opýtať",
+  "Never switch from this card": "Z tejto karty nikdy neprepínať",
+  "Standby below (watts)": "Pohotovosť pod (watty)",
+  "Compact view": "Kompaktné zobrazenie",
+  "Advanced": "Rozšírené",
+  "Power now": "Výkon teraz",
+  "{0} of {1} switched on": "{0} z {1} zapnutých",
+  "standby": "pohotovosť",
+  "not available": "nedostupný",
+  "Really switch?": "Naozaj prepnúť?",
+  "Switch": "Prepnúť",
+  "Switching is locked": "Prepínanie je uzamknuté",
+  "Peak": "Špička",
+  "Last 24 hours": "Posledných 24 hodín",
+  "Running": "Beží",
+  "Update available": "Dostupná aktualizácia",
+  "Weak Wi-Fi": "Slabá Wi-Fi"
+}

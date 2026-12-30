@@ -1,0 +1,21 @@
+{
+  "Plugs": "Konnektorok",
+  "Title": "Cím",
+  "Ask before switching": "Kérdezzen kapcsolás előtt",
+  "Never switch from this card": "Soha ne kapcsoljon erről a kártyáról",
+  "Standby below (watts)": "Készenlét ez alatt (watt)",
+  "Compact view": "Tömör nézet",
+  "Advanced": "Speciális",
+  "Power now": "Teljesítmény most",
+  "{0} of {1} switched on": "{1} közül {0} bekapcsolva",
+  "standby": "készenlét",
+  "not available": "nem érhető el",
+  "Really switch?": "Biztosan kapcsolja?",
+  "Switch": "Kapcsolás",
+  "Switching is locked": "A kapcsolás zárolva",
+  "Peak": "Csúcs",
+  "Last 24 hours": "Utolsó 24 óra",
+  "Running": "Működik",
+  "Update available": "Frissítés elérhető",
+  "Weak Wi-Fi": "Gyenge Wi-Fi"
+}

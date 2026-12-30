@@ -1,0 +1,21 @@
+{
+  "Plugs": "Розетки",
+  "Title": "Заголовок",
+  "Ask before switching": "Запитувати перед перемиканням",
+  "Never switch from this card": "Ніколи не перемикати з цієї картки",
+  "Standby below (watts)": "Очікування нижче (Вт)",
+  "Compact view": "Компактний вигляд",
+  "Advanced": "Додатково",
+  "Power now": "Потужність зараз",
+  "{0} of {1} switched on": "{0} з {1} увімкнено",
+  "standby": "очікування",
+  "not available": "недоступний",
+  "Really switch?": "Справді перемкнути?",
+  "Switch": "Перемкнути",
+  "Switching is locked": "Перемикання заблоковано",
+  "Peak": "Пік",
+  "Last 24 hours": "Останні 24 години",
+  "Running": "Працює",
+  "Update available": "Доступне оновлення",
+  "Weak Wi-Fi": "Слабкий Wi-Fi"
+}

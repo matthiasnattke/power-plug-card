@@ -1,0 +1,21 @@
+{
+  "Plugs": "Ổ cắm",
+  "Title": "Tiêu đề",
+  "Ask before switching": "Hỏi trước khi bật/tắt",
+  "Never switch from this card": "Không bao giờ bật/tắt từ thẻ này",
+  "Standby below (watts)": "Chế độ chờ khi dưới (watt)",
+  "Compact view": "Hiển thị gọn",
+  "Advanced": "Nâng cao",
+  "Power now": "Công suất hiện tại",
+  "{0} of {1} switched on": "{0} trên {1} đang bật",
+  "standby": "chờ",
+  "not available": "không khả dụng",
+  "Really switch?": "Thật sự bật/tắt?",
+  "Switch": "Bật/tắt",
+  "Switching is locked": "Đã khóa bật/tắt",
+  "Peak": "Đỉnh",
+  "Last 24 hours": "24 giờ qua",
+  "Running": "Đang chạy",
+  "Update available": "Có bản cập nhật",
+  "Weak Wi-Fi": "Wi-Fi yếu"
+}

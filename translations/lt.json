@@ -1,0 +1,21 @@
+{
+  "Plugs": "Kištukai",
+  "Title": "Pavadinimo eilutė",
+  "Ask before switching": "Klausti prieš perjungiant",
+  "Never switch from this card": "Niekada neperjungti iš šios kortelės",
+  "Standby below (watts)": "Budėjimas žemiau (vatų)",
+  "Compact view": "Glaustas vaizdas",
+  "Advanced": "Išplėstiniai",
+  "Power now": "Galia dabar",
+  "{0} of {1} switched on": "Įjungta {0} iš {1}",
+  "standby": "budėjimas",
+  "not available": "nepasiekiamas",
+  "Really switch?": "Tikrai perjungti?",
+  "Switch": "Perjungti",
+  "Switching is locked": "Perjungimas užrakintas",
+  "Peak": "Pikas",
+  "Last 24 hours": "Paskutinės 24 valandos",
+  "Running": "Veikia",
+  "Update available": "Yra naujinimas",
+  "Weak Wi-Fi": "Silpnas Wi-Fi"
+}

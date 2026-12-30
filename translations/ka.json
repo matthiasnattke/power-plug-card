@@ -1,0 +1,21 @@
+{
+  "Plugs": "შტეკერები",
+  "Title": "სათაური",
+  "Ask before switching": "გადართვამდე კითხვა",
+  "Never switch from this card": "ამ ბარათიდან არასოდეს გადაირთოს",
+  "Standby below (watts)": "ლოდინის რეჟიმი ამაზე ნაკლებზე (ვატი)",
+  "Compact view": "კომპაქტური ხედი",
+  "Advanced": "დამატებითი",
+  "Power now": "სიმძლავრე ახლა",
+  "{0} of {1} switched on": "{1}-დან {0} ჩართულია",
+  "standby": "ლოდინის რეჟიმი",
+  "not available": "მიუწვდომელია",
+  "Really switch?": "ნამდვილად გადაირთოს?",
+  "Switch": "გადართვა",
+  "Switching is locked": "გადართვა დაბლოკილია",
+  "Peak": "პიკი",
+  "Last 24 hours": "ბოლო 24 საათი",
+  "Running": "მუშაობს",
+  "Update available": "ხელმისაწვდომია განახლება",
+  "Weak Wi-Fi": "სუსტი Wi-Fi"
+}
