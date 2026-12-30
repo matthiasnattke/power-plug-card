@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/matthiasnattke/power-plug-card/main/images/icon.png" alt="" width="96" height="96">
+</p>
+
 # Power Plug Card
 
 <p align="center">
