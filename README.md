@@ -48,7 +48,7 @@ If the search does not find the card yet, add it once as a custom repository: â‹
 
 ## Options
 
-All options can be set in the **visual editor**.
+All options can be set in the **visual editor**. From Home Assistant 2026.6 on, the card is also **suggested** when you add a card *by entity* and pick a switch that also measures power.
 
 | Option | Description |
 |---|---|

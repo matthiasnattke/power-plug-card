@@ -1,6 +1,6 @@
 /* Power Plug Card – metering plugs as sockets with power, the last 24 hours and safe switching.
    All Home Assistant languages, follows the user's language.  MIT License – see LICENSE */
-const PPC_VERSION = '1.0.0';
+const PPC_VERSION = '1.1.0';
 // English and German are built in. All other languages of Home Assistant are in power-plug-card-lang.js (made from translations/*.json) and are loaded when needed.
 const PPC_ALIAS = { 'es-419': 'es', gsw: 'de', nn: 'nb', no: 'nb' };
 const PPC_CODES = ['af', 'ar', 'bg', 'bn', 'bs', 'ca', 'cs', 'cy', 'da', 'el', 'eo', 'es', 'et', 'eu', 'fa', 'fi', 'fr', 'fy', 'ga', 'gl', 'he', 'hi', 'hr', 'hu', 'hy', 'id', 'is', 'it', 'ja', 'ka', 'ko', 'lb', 'lt', 'lv', 'mk', 'ml', 'ms', 'nb', 'nl', 'pl', 'pt', 'pt-BR', 'ro', 'ru', 'sk', 'sl', 'sq', 'sr', 'sr-Latn', 'sv', 'ta', 'te', 'th', 'tr', 'uk', 'ur', 'vi', 'zh-Hans', 'zh-Hant'];
@@ -137,8 +137,9 @@ const PPC_CSS = `ha-card{display:block;padding:16px;container-type:inline-size;b
 button{font:inherit;font-size:13px;border:0;border-radius:99px;padding:7px 14px;min-height:34px;cursor:pointer;background:var(--soft);color:var(--fg)}button:disabled{cursor:default;opacity:.6}
 svg text{font-family:inherit}`;
 const PPC_W = { W: 1, kW: 1e3, mW: 1e-3 };
+const ppcIs = (h, i) => i.startsWith('switch.') && PPC_SIB(h, i).some((e) => h.states[e].attributes.device_class === 'power') && !!h.states[i];
 class PowerPlugCard extends HTMLElement {
-  static getStubConfig(h) { const S = (h && h.states) || {}; return { entities: Object.keys(S).filter((i) => i.startsWith('switch.') && PPC_SIB(h, i).some((e) => S[e].attributes.device_class === 'power')).slice(0, 4) }; }
+  static getStubConfig(h) { const S = (h && h.states) || {}; return { entities: Object.keys(S).filter((i) => ppcIs(h, i)).slice(0, 4) }; }
   static getConfigForm() {
     const sw = { entity: { multiple: true, filter: { domain: ['switch', 'light'] } } };
     return { ...PPC_FORMOF((T) => [
@@ -221,6 +222,6 @@ button{flex:none;font-weight:600;max-width:46%;overflow-wrap:anywhere}button.is{
 }
 if (!customElements.get('power-plug-card')) customElements.define('power-plug-card', PowerPlugCard);
 window.customCards = window.customCards || [];
-if (!window.customCards.some((c) => c.type === 'power-plug-card')) window.customCards.push({ type: 'power-plug-card', name: 'Power Plug Card', description: 'Metering plugs as sockets with power, the last 24 hours and safe switching', preview: true, documentationURL: 'https://github.com/matthiasnattke/power-plug-card' });
+if (!window.customCards.some((c) => c.type === 'power-plug-card')) window.customCards.push({ type: 'power-plug-card', name: 'Power Plug Card', description: 'Metering plugs as sockets with power, the last 24 hours and safe switching', preview: true, documentationURL: 'https://github.com/matthiasnattke/power-plug-card', getEntitySuggestion: (h, id) => (ppcIs(h, id) ? { config: { type: 'custom:power-plug-card', entities: [id] } } : null) });
 console.info(`%c POWER-PLUG-CARD %c ${PPC_VERSION} `, 'color:#fff;background:#23804a;font-weight:700', 'color:#23804a;background:#fff');
 { const el = document.querySelector('home-assistant'); if (el && el.hass) PPC_LANG(el.hass); }
